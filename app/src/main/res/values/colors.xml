@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Primary: Electric Indigo -->
+    <color name="color_primary">#4055F4</color>
+    <color name="color_primary_dark">#1E3AD4</color>
+    <color name="color_primary_container">#DDE1FF</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_on_primary_container">#001063</color>
+
+    <!-- Brand Secondary: Mint Teal -->
+    <color name="color_secondary">#00BDA5</color>
+    <color name="color_secondary_container">#9EF5E3</color>
+    <color name="color_on_secondary_container">#00201A</color>
+
+    <!-- Surfaces (Light) -->
+    <color name="color_background">#F1F2FF</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#E3E5FF</color>
+    <color name="color_surface_container">#ECEEFF</color>
+
+    <!-- Text (Light) -->
+    <color name="color_on_surface">#1A1F3C</color>
+    <color name="color_on_surface_variant">#454D7A</color>
+    <color name="color_text_secondary">#5C6185</color>
+
+    <!-- Card &amp; Borders (Light) -->
+    <color name="color_card">#FFFFFF</color>
+    <color name="color_card_border">#CDD0FF</color>
+    <color name="color_divider">#E5E7FF</color>
+
+    <!-- Error -->
+    <color name="color_error">#E53935</color>
+    <color name="color_error_container">#FFECEC</color>
+
+    <!-- Header Gradient Colors -->
+    <color name="gradient_start">#1A2599</color>
+    <color name="gradient_end">#4A6CF7</color>
+
+    <!-- Dark Theme -->
+    <color name="dark_background">#0D1033</color>
+    <color name="dark_surface">#161C48</color>
+    <color name="dark_surface_variant">#252C5C</color>
+    <color name="dark_card_border">#2D3578</color>
+    <color name="dark_on_surface">#E4E6FF</color>
+    <color name="dark_on_surface_variant">#AAB0DC</color>
+    <color name="dark_primary">#8B93FF</color>
+    <color name="dark_primary_container">#1E3AD4</color>
+    <color name="dark_on_primary_container">#DDE1FF</color>
+</resources>

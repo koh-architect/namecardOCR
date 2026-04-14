@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="6dp">
+
+    <!-- 名刺画像 -->
+    <ImageView
+        android:id="@+id/imageBusinessCard"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:background="@color/color_surface_variant"
+        android:contentDescription="名刺画像"
+        android:scaleType="fitCenter"
+        android:src="@android:drawable/ic_menu_report_image" />
+
+    <!-- 画像未設定時のプレースホルダー (TextViewのまま・IDを維持) -->
+    <TextView
+        android:id="@+id/textPlaceholder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:text="📄\n\n画像未設定"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="14sp" />
+
+</FrameLayout>
